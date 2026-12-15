@@ -16,7 +16,7 @@ The Makefile reads the Fortran sources from `../src`, so this folder has to be t
 `doc/` folder of a GOTM 6 checkout:
 
 ```
-git clone --branch v6.0.2 https://github.com/gotm-model/code.git gotm6
+git clone --branch v6.0.2 https://github.com/gotm-model/gotm.git gotm6
 git clone https://github.com/gotm-model/manual-v6.git gotm6/doc-v6
 cd gotm6/doc-v6
 make a4_pdf        # also letter_pdf, html (latex2html)
